@@ -1,0 +1,84 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "Interview Preps",
+      "description": "Preparation session for upcoming interviews.",
+      "date": "2025-08-08",
+      "type": "Workshop",
+      "status": true,
+      "banner": {},
+      "location": "Onlines"
+    },
+    {
+      "id": "2",
+      "title": "Demo Presentation",
+      "description": "Live demo presentation for new product features.",
+      "date": "2025-08-10",
+      "type": "Webinar",
+      "status": true,
+      "banner": "demo-presentation.jpg",
+      "location": "Office"
+    },
+    {
+      "id": "3",
+      "title": "Team Strategy Meeting",
+      "description": "Discussion on company strategy and upcoming goals.",
+      "date": "2025-08-08",
+      "type": "Meetup",
+      "status": true,
+      "banner": "strategy-meeting.jpg",
+      "location": "Conference Room A"
+    },
+    {
+      "id": "4",
+      "title": "Project Kickoff",
+      "description": "Initial kickoff meeting for the new client project.",
+      "date": "2025-08-12",
+      "type": "Meetup",
+      "status": true,
+      "banner": "project-kickoff.jpg",
+      "location": "Remote"
+    },
+    {
+      "id": "5",
+      "title": "HR Policy Review",
+      "description": "Review and update of HR policies and guidelines.",
+      "date": "2025-08-05",
+      "type": "Workshop",
+      "status": false,
+      "banner": "hr-policy.jpg",
+      "location": "HR Department"
+    },
+    {
+      "id": "6",
+      "title": "Client Feedback Call",
+      "description": "Follow-up call to gather client feedback on deliverables.",
+      "date": "2025-08-15",
+      "type": "Webinar",
+      "status": true,
+      "banner": "client-feedback.jpg",
+      "location": "Online"
+    },
+    {
+      "id": "7",
+      "title": "Quarterly Review",
+      "description": "Performance review for the quarter.",
+      "date": "2025-07-25",
+      "type": "Meetup",
+      "status": false,
+      "banner": "quarterly-review.jpg",
+      "location": "Head Office"
+    },
+    {
+      "id": "8",
+      "title": "Training Workshop",
+      "description": "Hands-on training workshop for new employees.",
+      "date": "2025-08-08",
+      "type": "Workshop",
+      "status": true,
+      "banner": "training-workshop.jpg",
+      "location": "Training Hall"
+    }
+  ]
+}
